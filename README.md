@@ -85,7 +85,7 @@
     <img src="https://img.shields.io/badge/Gmail-00406F?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/pedro-vinicius">
+  <a href="https://www.linkedin.com/in/pedro-vinicius-3621aa406/">
     <img src="https://img.shields.io/badge/LinkedIn-00406F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
