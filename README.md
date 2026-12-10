@@ -2,12 +2,12 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=00406f"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=DC2626"/>
 
 <br>
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&color=00406f&width=900&size=30&center=true&lines=Hello!+My+name+is+Vinicius;I+am+from+Brazil;I'm+a+student+of+Analysis+and+Systems+Development;Be+welcome!"
+  src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&color=DC2626&width=900&size=30&center=true&lines=Hello!+My+name+is+Vinicius;I+am+from+Brazil;I'm+a+student+of+Analysis+and+Systems+Development;Be+welcome!"
   alt="Hello! My name is Vinicius"
 />
 
@@ -36,22 +36,22 @@
 ## 📊 Estatísticas do GitHub
 
 <p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pedrovinicius-dev&theme=2077" alt="Perfil Detalhado" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pedrovinicius-dev&theme=radical&cache=20261210" alt="Perfil Detalhado" />
 </p>
 
 <table align="center">
   <tr>
     <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pedrovinicius-dev&theme=2077" alt="Top Languages by Repo" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pedrovinicius-dev&theme=radical&cache=20261210" alt="Top Languages by Repo" />
     </td>
     <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pedrovinicius-dev&theme=2077" alt="Top Languages by Commit" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pedrovinicius-dev&theme=radical&cache=20261210" alt="Top Languages by Commit" />
     </td>
   </tr>
 </table>
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=00406f&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=DC2626&section=footer"/>
 
 </div>
